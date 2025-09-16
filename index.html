@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ration Right</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ration Right</h1>
+  </header>
+
+  <!-- LOGIN PAGE -->
+  <section id="login-page" class="card">
+    <h2>📱 Login</h2>
+    <input type="tel" id="phone-number" placeholder="Enter mobile number">
+    <button id="send-otp">Send OTP</button>
+    <input type="text" id="otp-input" placeholder="Enter OTP" class="hidden">
+    <button id="verify-otp" class="hidden">Verify OTP</button>
+    <button id="biometric-btn">Login with Fingerprint</button>
+  </section>
+
+  <!-- Fingerprint Section -->
+  <section id="fingerprint-section" class="card hidden">
+    <h2>🔒 Scan Your Fingerprint</h2>
+    <div class="fingerprint" id="fingerprint"></div>
+    <p>Touch the fingerprint sensor to continue</p>
+    <button class="back-btn" data-back="login-page">⬅ Back</button>
+  </section>
+
+  <!-- ORDER PAGE -->
+  <section id="order-page" class="card hidden">
+    <h2>🛒 Your Order</h2>
+    <form id="order-form">
+      <p>Rice: <b>10 Kg</b></p>
+      <p>Wheat: <b>5 Kg</b></p>
+      <p>Sugar: <b>2 Kg</b></p>
+      <button type="submit">Place Order</button>
+      <button type="button" id="cancel-order">Cancel Order</button>
+    </form>
+    <div id="order-status"></div>
+    <button class="back-btn" data-back="login-page">⬅ Back</button>
+  </section>
+
+  <!-- TRACKING PAGE (only time, no map) -->
+  <section id="tracking-page" class="card hidden">
+    <h2>🚚 Delivery Status</h2>
+    <p id="delivery-status">Expected delivery within 30 minutes.</p>
+    <button id="mark-delivered">Mark as Delivered</button>
+    <button class="back-btn" data-back="order-page">⬅ Back</button>
+  </section>
+
+  <!-- FEEDBACK PAGE -->
+  <section id="feedback-page" class="card hidden">
+    <h2>⭐ Rate Your Experience</h2>
+    <div id="rating">
+      <span class="star">☆</span>
+      <span class="star">☆</span>
+      <span class="star">☆</span>
+      <span class="star">☆</span>
+      <span class="star">☆</span>
+    </div>
+    <textarea id="feedback" placeholder="Enter your feedback..."></textarea>
+    <button id="submit-feedback">Submit Feedback</button>
+    <button class="back-btn" data-back="tracking-page">⬅ Back</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
